@@ -1,0 +1,36 @@
+{
+  "eyebrow": "भूकंपीय घटना प्रबंधन",
+  "title": "भूकंप सूची",
+  "description": "रिपोर्ट की गई घटनाओं, उद्गम समय, परिमाण और स्थानों की समीक्षा करें।",
+  "sampleBadge": "नमूना डेटा · लाइव नहीं",
+  "summary": {
+    "accessibleName": "नमूना सूची का सारांश",
+    "eventsShown": "दिखाई गई घटनाएँ",
+    "illustrativeRecords": "उदाहरण रिकॉर्ड",
+    "largestMagnitude": "नमूने का सबसे बड़ा परिमाण",
+    "dataSource": "डेटा स्रोत",
+    "localDemo": "स्थानीय डेमो",
+    "notLive": "कोई बैकएंड या लाइव फ़ीड जुड़ी नहीं है"
+  },
+  "map": {
+    "eyebrow": "भौगोलिक दृश्य",
+    "title": "घटना मानचित्र",
+    "notConnected": "इस डेमो में मानचित्र डेटा और इंटरैक्टिव GIS उपलब्ध नहीं हैं।",
+    "placeholder": "मानचित्र एकीकरण लंबित है",
+    "accessibleName": "मानचित्र पूर्वावलोकन स्थानधारक"
+  },
+  "events": {
+    "title": "हाल की घटनाएँ",
+    "description": "सूची इंटरफ़ेस के उदाहरण रिकॉर्ड",
+    "records_one": "{{count}} रिकॉर्ड",
+    "records_other": "{{count}} रिकॉर्ड",
+    "caption": "भूकंप की उदाहरण घटनाएँ; ये लाइव अवलोकन नहीं हैं।",
+    "eventId": "घटना ID",
+    "originTime": "उद्गम समय (UTC)",
+    "region": "क्षेत्र",
+    "magnitude": "परिमाण",
+    "depth": "गहराई",
+    "epicenter": "अधिकेंद्र",
+    "depthValue": "{{value}} किमी"
+  }
+}

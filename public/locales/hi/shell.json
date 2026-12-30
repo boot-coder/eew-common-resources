@@ -1,0 +1,39 @@
+{
+  "appName": "भूकंप पूर्व चेतावनी",
+  "workspace": "कार्यक्षेत्र",
+  "development": "विकास",
+  "developmentShell": "विकास शेल",
+  "navigation": {
+    "main": "मुख्य नेविगेशन",
+    "earthquakes": "भूकंप",
+    "users": "उपयोगकर्ता और पहुँच"
+  },
+  "profile": {
+    "openMenu": "प्रोफ़ाइल मेनू खोलें",
+    "demoOperator": "डेमो ऑपरेटर",
+    "demoAccount": "डेमो खाता",
+    "demo": "डेमो",
+    "email": "demo.operator@example.org",
+    "accountActionsUnavailable": "OIDC साइन-इन कॉन्फ़िगर होने के बाद खाता संबंधी कार्रवाइयाँ उपलब्ध होंगी।",
+    "myProfile": "मेरी प्रोफ़ाइल",
+    "preferences": "प्राथमिकताएँ",
+    "comingSoon": "जल्द आ रहा है",
+    "signOut": "साइन आउट",
+    "oidcRequired": "OIDC आवश्यक है",
+    "language": "भाषा",
+    "languageChangeFailed": "भाषा नहीं बदली जा सकी: {{message}}"
+  },
+  "module": {
+    "loading": "{{name}} मॉड्यूल लोड हो रहा है…",
+    "unavailableEyebrow": "मॉड्यूल उपलब्ध नहीं",
+    "unavailableTitle": "{{name}} लोड नहीं हो सका",
+    "unavailableMessage": "मॉड्यूल बंद हो सकता है या अस्थायी रूप से उपलब्ध न हो। ऐप्लिकेशन को फिर से लोड करें।",
+    "reload": "ऐप्लिकेशन फिर से लोड करें"
+  },
+  "notFound": {
+    "eyebrow": "पृष्ठ नहीं मिला",
+    "title": "यह पृष्ठ उपलब्ध नहीं है",
+    "message": "पता जाँचें या उपलब्ध कार्यक्षेत्र मॉड्यूल पर लौटें।",
+    "earthquakesLink": "भूकंप पर जाएँ"
+  }
+}

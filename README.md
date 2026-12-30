@@ -25,8 +25,9 @@ English namespace is available at
 3. The browser's preferred languages.
 4. English (`en`).
 
-Unsupported locale values are ignored, and English is the fallback language.
-Add a locale to `SUPPORTED_LOCALES` and add matching files under
+Supported locales are English (`en`) and Hindi (`hi`). Unsupported locale
+values are ignored, and English is the fallback language. Add a locale to
+`SUPPORTED_LOCALES` and add matching files under
 `public/locales/<locale>/` when translations are introduced. Namespaces are
 `common`, `shell`, `earthquakes`, and `users`.
 

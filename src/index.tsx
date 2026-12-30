@@ -14,7 +14,7 @@ export { useTranslation }
 
 export const DEFAULT_LOCALE = 'en'
 export const LOCALE_STORAGE_KEY = 'eew.locale'
-export const SUPPORTED_LOCALES = ['en'] as const
+export const SUPPORTED_LOCALES = ['en', 'hi'] as const
 
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number]
 
@@ -240,6 +240,10 @@ export function CommonResourcesProvider({
       i18n.off('languageChanged', updateLocale)
     }
   }, [])
+
+  useEffect(() => {
+    document.documentElement.lang = locale
+  }, [locale])
 
   const changeLocale = useCallback(async (requestedLocale: string) => {
     const supportedLocale = normalizeLocale(requestedLocale)
