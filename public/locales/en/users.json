@@ -1,0 +1,55 @@
+{
+  "eyebrow": "IDENTITY & ACCESS",
+  "title": "Users and access",
+  "description": "Review platform access and assign an application role.",
+  "inviteUser": "Invite user",
+  "demoNotice": "Demo directory. Changes stay in this browser session; authentication and account provisioning are not connected.",
+  "summary": {
+    "accessibleName": "User summary",
+    "total": "Total users",
+    "active": "Active",
+    "invitationsPending": "Invitations pending"
+  },
+  "directory": {
+    "title": "User directory",
+    "description": "Manage who can access EEW workspace modules.",
+    "user_one": "{{count}} user",
+    "user_other": "{{count}} users",
+    "searchLabel": "Search users",
+    "searchPlaceholder": "Search name or email",
+    "roleFilterLabel": "Filter by role",
+    "allRoles": "All roles",
+    "caption": "Demo users, their application roles, account status, and recent activity.",
+    "userColumn": "User",
+    "roleColumn": "Application role",
+    "statusColumn": "Status",
+    "lastActivityColumn": "Last activity",
+    "noResults": "No users match your search and role filter."
+  },
+  "roles": {
+    "administrator": "Administrator",
+    "seismologist": "Seismologist",
+    "viewer": "Viewer"
+  },
+  "statuses": {
+    "active": "Active",
+    "invited": "Invited",
+    "suspended": "Suspended"
+  },
+  "activity": {
+    "today": "Today, {{time}}",
+    "yesterday": "Yesterday",
+    "invitationSent": "Invitation sent"
+  },
+  "invite": {
+    "eyebrow": "DEMO ACTION",
+    "title": "Invite a user",
+    "description": "This adds a temporary demo row only. It does not send an email or create an identity-provider account.",
+    "fullName": "Full name",
+    "email": "Email address",
+    "role": "Application role",
+    "cancel": "Cancel",
+    "addDemoUser": "Add demo user",
+    "close": "Close invite form"
+  }
+}

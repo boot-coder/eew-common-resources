@@ -1,0 +1,41 @@
+{
+  "name": "@eew/common-resources",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./theme.css": "./src/theme.css"
+  },
+  "files": [
+    "dist",
+    "src/theme.css",
+    "public/locales",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test tests/*.test.js",
+    "dev:resources": "vite --host 127.0.0.1"
+  },
+  "dependencies": {
+    "i18next": "^25.6.0",
+    "i18next-http-backend": "^3.0.2",
+    "react-i18next": "^16.3.5"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.5"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "eyebrow": "SEISMIC EVENT MANAGEMENT",
+  "title": "Earthquake catalog",
+  "description": "Review reported events, origin times, magnitudes, and locations.",
+  "sampleBadge": "Sample data · not live",
+  "summary": {
+    "accessibleName": "Sample catalog summary",
+    "eventsShown": "Events shown",
+    "illustrativeRecords": "Illustrative records",
+    "largestMagnitude": "Largest sample magnitude",
+    "dataSource": "Data source",
+    "localDemo": "Local demo",
+    "notLive": "No backend or live feed is connected"
+  },
+  "map": {
+    "eyebrow": "GEOGRAPHIC VIEW",
+    "title": "Event map",
+    "notConnected": "Map data and interactive GIS are not connected in this demo.",
+    "placeholder": "Map integration pending",
+    "accessibleName": "Map preview placeholder"
+  },
+  "events": {
+    "title": "Recent events",
+    "description": "Example records for the catalog interface",
+    "records_one": "{{count}} record",
+    "records_other": "{{count}} records",
+    "caption": "Illustrative earthquake events; these are not live observations.",
+    "eventId": "Event ID",
+    "originTime": "Origin time (UTC)",
+    "region": "Region",
+    "magnitude": "Magnitude",
+    "depth": "Depth",
+    "epicenter": "Epicenter",
+    "depthValue": "{{value}} km"
+  }
+}

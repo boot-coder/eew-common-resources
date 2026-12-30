@@ -1,0 +1,39 @@
+{
+  "appName": "Earthquake Early Warning",
+  "workspace": "Workspace",
+  "development": "Development",
+  "developmentShell": "Development shell",
+  "navigation": {
+    "main": "Main navigation",
+    "earthquakes": "Earthquakes",
+    "users": "Users & access"
+  },
+  "profile": {
+    "openMenu": "Open profile menu",
+    "demoOperator": "Demo operator",
+    "demoAccount": "Demo account",
+    "demo": "Demo",
+    "email": "demo.operator@example.org",
+    "accountActionsUnavailable": "Account actions will be available after OIDC sign-in is configured.",
+    "myProfile": "My profile",
+    "preferences": "Preferences",
+    "comingSoon": "Coming soon",
+    "signOut": "Sign out",
+    "oidcRequired": "OIDC required",
+    "language": "Language",
+    "languageChangeFailed": "Could not change the language: {{message}}"
+  },
+  "module": {
+    "loading": "Loading {{name}} module…",
+    "unavailableEyebrow": "MODULE UNAVAILABLE",
+    "unavailableTitle": "{{name}} could not be loaded",
+    "unavailableMessage": "The module may be offline or temporarily unreachable. Try reloading the application.",
+    "reload": "Reload application"
+  },
+  "notFound": {
+    "eyebrow": "PAGE NOT FOUND",
+    "title": "This page isn’t available",
+    "message": "Check the address or return to an available workspace module.",
+    "earthquakesLink": "Go to Earthquakes"
+  }
+}

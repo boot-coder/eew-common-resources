@@ -1,0 +1,5 @@
+{
+  "loading": "Loading language resources…",
+  "resourceErrorTitle": "Localization resources could not be loaded",
+  "resourceErrorHint": "Check that the common-resources server is available at {{url}}."
+}
