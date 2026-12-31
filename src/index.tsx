@@ -14,7 +14,7 @@ export { useTranslation }
 
 export const DEFAULT_LOCALE = 'en'
 export const LOCALE_STORAGE_KEY = 'eew.locale'
-export const SUPPORTED_LOCALES = ['en', 'hi'] as const
+export const SUPPORTED_LOCALES = ['en', 'hi', 'en-XA'] as const
 
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number]
 

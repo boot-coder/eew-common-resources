@@ -10,6 +10,10 @@ test('normalizes a supported browser locale with a region', () => {
   assert.equal(normalizeLocale('en-IN'), 'en')
 })
 
+test('normalizes the pseudo-locale region exactly', () => {
+  assert.equal(normalizeLocale('en-XA'), 'en-XA')
+})
+
 test('normalizes Hindi browser locales with a region', () => {
   assert.equal(normalizeLocale('hi-IN'), 'hi')
 })
@@ -20,6 +24,10 @@ test('profile locale takes precedence over saved and browser locales', () => {
 
 test('profile locale takes precedence when Hindi is selected', () => {
   assert.equal(resolveLocalePreference('hi', 'en', ['en-US']), 'hi')
+})
+
+test('profile pseudo-locale preference takes precedence', () => {
+  assert.equal(resolveLocalePreference('en-XA', 'en', ['hi-IN']), 'en-XA')
 })
 
 test('saved locale takes precedence over browser locales', () => {
@@ -36,6 +44,13 @@ test('uses browser locale when no profile or saved preference is available', () 
 
 test('uses Hindi browser locale when no profile or saved preference is available', () => {
   assert.equal(resolveLocalePreference(undefined, undefined, ['hi-IN']), 'hi')
+})
+
+test('uses browser pseudo-locale when no profile or saved preference is available', () => {
+  assert.equal(
+    resolveLocalePreference(undefined, undefined, ['en-XA']),
+    'en-XA',
+  )
 })
 
 test('ignores an unsupported profile locale and checks saved preference', () => {

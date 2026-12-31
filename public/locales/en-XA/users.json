@@ -1,0 +1,63 @@
+{
+  "eyebrow": "[!! ÏÍDËÉÑTÏÍTY & ÁÁÇÇËÉSS !!]",
+  "title": "[!! ÜÚsëérs ááñd ááççëéss !!]",
+  "description": "[!! Rëévïíëéw pláátfôórm ááççëéss ááñd áássïígñ ááñ áápplïíçáátïíôóñ rôólëé. !!]",
+  "inviteUser": "[!! ÏÍñvïítëé üúsëér !!]",
+  "dashboardWidget": {
+    "eyebrow": "[!! ÁÁÇÇËÉSS ÔÓVËÉRVÏÍËÉW !!]",
+    "title": "[!! ÜÚsëér ááççëéss !!]",
+    "sampleData": "[!! Dëémôó dïírëéçtôóry dáátáá !!]",
+    "activeUsers": "[!! ÁÁçtïívëé üúsëérs !!]",
+    "pendingInvitations": "[!! Pëéñdïíñg ïíñvïítáátïíôóñs !!]",
+    "openDirectory": "[!! ÔÓpëéñ üúsëér dïírëéçtôóry !!]"
+  },
+  "demoNotice": "[!! Dëémôó dïírëéçtôóry. Çhááñgëés stááy ïíñ thïís brôówsëér sëéssïíôóñ; ááüúthëéñtïíçáátïíôóñ ááñd ááççôóüúñt prôóvïísïíôóñïíñg áárëé ñôót çôóññëéçtëéd. !!]",
+  "summary": {
+    "accessibleName": "[!! ÜÚsëér süúmmááry !!]",
+    "total": "[!! Tôótáál üúsëérs !!]",
+    "active": "[!! ÁÁçtïívëé !!]",
+    "invitationsPending": "[!! ÏÍñvïítáátïíôóñs pëéñdïíñg !!]"
+  },
+  "directory": {
+    "title": "[!! ÜÚsëér dïírëéçtôóry !!]",
+    "description": "[!! Mááñáágëé whôó çááñ ááççëéss ËÉËÉW wôórkspááçëé môódüúlëés. !!]",
+    "user_one": "[!! {{count}} üúsëér !!]",
+    "user_other": "[!! {{count}} üúsëérs !!]",
+    "searchLabel": "[!! Sëéáárçh üúsëérs !!]",
+    "searchPlaceholder": "[!! Sëéáárçh ñáámëé ôór ëémááïíl !!]",
+    "roleFilterLabel": "[!! Fïíltëér by rôólëé !!]",
+    "allRoles": "[!! ÁÁll rôólëés !!]",
+    "caption": "[!! Dëémôó üúsëérs, thëéïír áápplïíçáátïíôóñ rôólëés, ááççôóüúñt stáátüús, ááñd rëéçëéñt ááçtïívïíty. !!]",
+    "userColumn": "[!! ÜÚsëér !!]",
+    "roleColumn": "[!! ÁÁpplïíçáátïíôóñ rôólëé !!]",
+    "statusColumn": "[!! Stáátüús !!]",
+    "lastActivityColumn": "[!! Láást ááçtïívïíty !!]",
+    "noResults": "[!! Ñôó üúsëérs máátçh yôóüúr sëéáárçh ááñd rôólëé fïíltëér. !!]"
+  },
+  "roles": {
+    "administrator": "[!! ÁÁdmïíñïístráátôór !!]",
+    "seismologist": "[!! Sëéïísmôólôógïíst !!]",
+    "viewer": "[!! Vïíëéwëér !!]"
+  },
+  "statuses": {
+    "active": "[!! ÁÁçtïívëé !!]",
+    "invited": "[!! ÏÍñvïítëéd !!]",
+    "suspended": "[!! Süúspëéñdëéd !!]"
+  },
+  "activity": {
+    "today": "[!! Tôódááy, {{time}} !!]",
+    "yesterday": "[!! Yëéstëérdááy !!]",
+    "invitationSent": "[!! ÏÍñvïítáátïíôóñ sëéñt !!]"
+  },
+  "invite": {
+    "eyebrow": "[!! DËÉMÔÓ ÁÁÇTÏÍÔÓÑ !!]",
+    "title": "[!! ÏÍñvïítëé áá üúsëér !!]",
+    "description": "[!! Thïís áádds áá tëémpôórááry dëémôó rôów ôóñly. ÏÍt dôóëés ñôót sëéñd ááñ ëémááïíl ôór çrëéáátëé ááñ ïídëéñtïíty-prôóvïídëér ááççôóüúñt. !!]",
+    "fullName": "[!! Füúll ñáámëé !!]",
+    "email": "[!! ËÉmááïíl ááddrëéss !!]",
+    "role": "[!! ÁÁpplïíçáátïíôóñ rôólëé !!]",
+    "cancel": "[!! Çááñçëél !!]",
+    "addDemoUser": "[!! ÁÁdd dëémôó üúsëér !!]",
+    "close": "[!! Çlôósëé ïíñvïítëé fôórm !!]"
+  }
+}

@@ -38,6 +38,7 @@
     "signOut": "साइन आउट",
     "oidcRequired": "OIDC आवश्यक है",
     "language": "भाषा",
+    "pseudoLocale": "छद्म-स्थानीयकरण (परीक्षण)",
     "languageChangeFailed": "भाषा नहीं बदली जा सकी: {{message}}"
   },
   "module": {

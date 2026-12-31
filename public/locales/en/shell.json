@@ -38,6 +38,7 @@
     "signOut": "Sign out",
     "oidcRequired": "OIDC required",
     "language": "Language",
+    "pseudoLocale": "Pseudo-localization (test)",
     "languageChangeFailed": "Could not change the language: {{message}}"
   },
   "module": {

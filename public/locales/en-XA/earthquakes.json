@@ -1,0 +1,43 @@
+{
+  "eyebrow": "[!! SËÉÏÍSMÏÍÇ ËÉVËÉÑT MÁÁÑÁÁGËÉMËÉÑT !!]",
+  "title": "[!! ËÉáárthqüúáákëé çáátáálôóg !!]",
+  "description": "[!! Rëévïíëéw rëépôórtëéd ëévëéñts, ôórïígïíñ tïímëés, máágñïítüúdëés, ááñd lôóçáátïíôóñs. !!]",
+  "sampleBadge": "[!! Sáámplëé dáátáá · ñôót lïívëé !!]",
+  "dashboardWidget": {
+    "eyebrow": "[!! ËÉÁÁRTHQÜÚÁÁKËÉ ÔÓVËÉRVÏÍËÉW !!]",
+    "title": "[!! ËÉáárthqüúáákëé ááçtïívïíty !!]",
+    "eventCount": "[!! ËÉvëéñts ïíñ sáámplëé !!]",
+    "largestMagnitude": "[!! Láárgëést máágñïítüúdëé !!]",
+    "openCatalog": "[!! ÔÓpëéñ ëéáárthqüúáákëé çáátáálôóg !!]"
+  },
+  "summary": {
+    "accessibleName": "[!! Sáámplëé çáátáálôóg süúmmááry !!]",
+    "eventsShown": "[!! ËÉvëéñts shôówñ !!]",
+    "illustrativeRecords": "[!! ÏÍllüústráátïívëé rëéçôórds !!]",
+    "largestMagnitude": "[!! Láárgëést sáámplëé máágñïítüúdëé !!]",
+    "dataSource": "[!! Dáátáá sôóüúrçëé !!]",
+    "localDemo": "[!! Lôóçáál dëémôó !!]",
+    "notLive": "[!! Ñôó bááçkëéñd ôór lïívëé fëéëéd ïís çôóññëéçtëéd !!]"
+  },
+  "map": {
+    "eyebrow": "[!! GËÉÔÓGRÁÁPHÏÍÇ VÏÍËÉW !!]",
+    "title": "[!! ËÉvëéñt mááp !!]",
+    "notConnected": "[!! Mááp dáátáá ááñd ïíñtëérááçtïívëé GÏÍS áárëé ñôót çôóññëéçtëéd ïíñ thïís dëémôó. !!]",
+    "placeholder": "[!! Mááp ïíñtëégráátïíôóñ pëéñdïíñg !!]",
+    "accessibleName": "[!! Mááp prëévïíëéw plááçëéhôóldëér !!]"
+  },
+  "events": {
+    "title": "[!! Rëéçëéñt ëévëéñts !!]",
+    "description": "[!! ËÉxáámplëé rëéçôórds fôór thëé çáátáálôóg ïíñtëérfááçëé !!]",
+    "records_one": "[!! {{count}} rëéçôórd !!]",
+    "records_other": "[!! {{count}} rëéçôórds !!]",
+    "caption": "[!! ÏÍllüústráátïívëé ëéáárthqüúáákëé ëévëéñts; thëésëé áárëé ñôót lïívëé ôóbsëérváátïíôóñs. !!]",
+    "eventId": "[!! ËÉvëéñt ÏÍD !!]",
+    "originTime": "[!! ÔÓrïígïíñ tïímëé (ÜÚTÇ) !!]",
+    "region": "[!! Rëégïíôóñ !!]",
+    "magnitude": "[!! Máágñïítüúdëé !!]",
+    "depth": "[!! Dëépth !!]",
+    "epicenter": "[!! ËÉpïíçëéñtëér !!]",
+    "depthValue": "[!! {{value}} km !!]"
+  }
+}

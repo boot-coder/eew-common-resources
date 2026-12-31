@@ -25,11 +25,21 @@ English namespace is available at
 3. The browser's preferred languages.
 4. English (`en`).
 
-Supported locales are English (`en`) and Hindi (`hi`). Unsupported locale
-values are ignored, and English is the fallback language. Add a locale to
-`SUPPORTED_LOCALES` and add matching files under
-`public/locales/<locale>/` when translations are introduced. Namespaces are
-`common`, `shell`, `earthquakes`, and `users`.
+Supported locales are English (`en`), Hindi (`hi`), and pseudo-localization
+(`en-XA`). Unsupported locale values are ignored, and English is the fallback
+language. Namespaces are `common`, `shell`, `earthquakes`, and `users`.
+
+`en-XA` is generated from the English JSON files to help test text expansion,
+layout, and interpolation without maintaining a separate translation by hand.
+After changing English strings, regenerate it with:
+
+```bash
+npm run generate:pseudo-locale
+```
+
+The generator is `scripts/generate-pseudo-locale.mjs`; it keeps JSON keys and
+`{{placeholders}}` intact. Do not edit the generated `public/locales/en-XA/`
+files manually.
 
 The shell and standalone MFE entry points read
 `VITE_COMMON_RESOURCES_BASE_URL`; it must point to the deployed static

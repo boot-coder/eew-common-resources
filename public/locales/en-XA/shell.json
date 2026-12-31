@@ -1,0 +1,57 @@
+{
+  "appName": "[!! ËÉáárthqüúáákëé ËÉáárly Wáárñïíñg !!]",
+  "workspace": "[!! Wôórkspááçëé !!]",
+  "development": "[!! Dëévëélôópmëéñt !!]",
+  "developmentShell": "[!! Dëévëélôópmëéñt shëéll !!]",
+  "dashboard": {
+    "eyebrow": "[!! ÔÓPËÉRÁÁTÏÍÔÓÑS ÔÓVËÉRVÏÍËÉW !!]",
+    "title": "[!! Dááshbôóáárd !!]",
+    "description": "[!! ÁÁ sñáápshôót ôóf thëé ËÉËÉW môódüúlëés yôóüú üúsëé môóst. !!]",
+    "customize": "[!! Çüústôómïízëé dááshbôóáárd !!]",
+    "done": "[!! Dôóñëé !!]",
+    "customizationTitle": "[!! Çüústôómïízëé yôóüúr dááshbôóáárd !!]",
+    "customizationDescription": "[!! ÁÁdd çáárds, rëéôórdëér thëém, ôór rëémôóvëé çáárds yôóüú dôóñ't ñëéëéd. Yôóüúr lááyôóüút ïís sáávëéd ïíñ thïís brôówsëér. !!]",
+    "reset": "[!! Rëéstôórëé dëéfááüúlts !!]",
+    "noAvailableWidgets": "[!! ÁÁll áávááïílááblëé çáárds áárëé áálrëéáády ôóñ yôóüúr dááshbôóáárd. !!]",
+    "loadingWidget": "[!! Lôóáádïíñg {{name}} çáárd… !!]",
+    "moveUp": "[!! Môóvëé {{name}} üúp !!]",
+    "moveDown": "[!! Môóvëé {{name}} dôówñ !!]",
+    "removeWidget": "[!! Rëémôóvëé {{name}} çáárd !!]",
+    "emptyTitle": "[!! Yôóüúr dááshbôóáárd ïís ëémpty !!]",
+    "emptyDescription": "[!! Çüústôómïízëé yôóüúr dááshbôóáárd tôó áádd áá çáárd. !!]"
+  },
+  "navigation": {
+    "main": "[!! Mááïíñ ñáávïígáátïíôóñ !!]",
+    "earthquakes": "[!! ËÉáárthqüúáákëés !!]",
+    "users": "[!! ÜÚsëérs & ááççëéss !!]"
+  },
+  "profile": {
+    "openMenu": "[!! ÔÓpëéñ prôófïílëé mëéñüú !!]",
+    "demoOperator": "[!! Dëémôó ôópëéráátôór !!]",
+    "demoAccount": "[!! Dëémôó ááççôóüúñt !!]",
+    "demo": "[!! Dëémôó !!]",
+    "email": "[!! dëémôó.ôópëéráátôór@ëéxáámplëé.ôórg !!]",
+    "accountActionsUnavailable": "[!! ÁÁççôóüúñt ááçtïíôóñs wïíll bëé áávááïílááblëé ááftëér ÔÓÏÍDÇ sïígñ-ïíñ ïís çôóñfïígüúrëéd. !!]",
+    "myProfile": "[!! My prôófïílëé !!]",
+    "preferences": "[!! Prëéfëérëéñçëés !!]",
+    "comingSoon": "[!! Çôómïíñg sôóôóñ !!]",
+    "signOut": "[!! Sïígñ ôóüút !!]",
+    "oidcRequired": "[!! ÔÓÏÍDÇ rëéqüúïírëéd !!]",
+    "language": "[!! Lááñgüúáágëé !!]",
+    "pseudoLocale": "[!! Psëéüúdôó-lôóçáálïízáátïíôóñ (tëést) !!]",
+    "languageChangeFailed": "[!! Çôóüúld ñôót çhááñgëé thëé lááñgüúáágëé: {{message}} !!]"
+  },
+  "module": {
+    "loading": "[!! Lôóáádïíñg {{name}} môódüúlëé… !!]",
+    "unavailableEyebrow": "[!! MÔÓDÜÚLËÉ ÜÚÑÁÁVÁÁÏÍLÁÁBLËÉ !!]",
+    "unavailableTitle": "[!! {{name}} çôóüúld ñôót bëé lôóáádëéd !!]",
+    "unavailableMessage": "[!! Thëé môódüúlëé mááy bëé ôófflïíñëé ôór tëémpôóráárïíly üúñrëéááçhááblëé. Try rëélôóáádïíñg thëé áápplïíçáátïíôóñ. !!]",
+    "reload": "[!! Rëélôóáád áápplïíçáátïíôóñ !!]"
+  },
+  "notFound": {
+    "eyebrow": "[!! PÁÁGËÉ ÑÔÓT FÔÓÜÚÑD !!]",
+    "title": "[!! Thïís páágëé ïísñ’t áávááïílááblëé !!]",
+    "message": "[!! Çhëéçk thëé ááddrëéss ôór rëétüúrñ tôó ááñ áávááïílááblëé wôórkspááçëé môódüúlëé. !!]",
+    "earthquakesLink": "[!! Gôó tôó ËÉáárthqüúáákëés !!]"
+  }
+}

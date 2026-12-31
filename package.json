@@ -22,6 +22,7 @@
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "npm run build && node --test tests/*.test.js",
+    "generate:pseudo-locale": "node scripts/generate-pseudo-locale.mjs",
     "dev:resources": "vite --host 127.0.0.1"
   },
   "dependencies": {
