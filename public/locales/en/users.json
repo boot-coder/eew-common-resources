@@ -3,6 +3,14 @@
   "title": "Users and access",
   "description": "Review platform access and assign an application role.",
   "inviteUser": "Invite user",
+  "dashboardWidget": {
+    "eyebrow": "ACCESS OVERVIEW",
+    "title": "User access",
+    "sampleData": "Demo directory data",
+    "activeUsers": "Active users",
+    "pendingInvitations": "Pending invitations",
+    "openDirectory": "Open user directory"
+  },
   "demoNotice": "Demo directory. Changes stay in this browser session; authentication and account provisioning are not connected.",
   "summary": {
     "accessibleName": "User summary",

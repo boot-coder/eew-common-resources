@@ -3,6 +3,23 @@
   "workspace": "Workspace",
   "development": "Development",
   "developmentShell": "Development shell",
+  "dashboard": {
+    "eyebrow": "OPERATIONS OVERVIEW",
+    "title": "Dashboard",
+    "description": "A snapshot of the EEW modules you use most.",
+    "customize": "Customize dashboard",
+    "done": "Done",
+    "customizationTitle": "Customize your dashboard",
+    "customizationDescription": "Add cards, reorder them, or remove cards you don't need. Your layout is saved in this browser.",
+    "reset": "Restore defaults",
+    "noAvailableWidgets": "All available cards are already on your dashboard.",
+    "loadingWidget": "Loading {{name}} card…",
+    "moveUp": "Move {{name}} up",
+    "moveDown": "Move {{name}} down",
+    "removeWidget": "Remove {{name}} card",
+    "emptyTitle": "Your dashboard is empty",
+    "emptyDescription": "Customize your dashboard to add a card."
+  },
   "navigation": {
     "main": "Main navigation",
     "earthquakes": "Earthquakes",

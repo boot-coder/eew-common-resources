@@ -3,6 +3,13 @@
   "title": "भूकंप सूची",
   "description": "रिपोर्ट की गई घटनाओं, उद्गम समय, परिमाण और स्थानों की समीक्षा करें।",
   "sampleBadge": "नमूना डेटा · लाइव नहीं",
+  "dashboardWidget": {
+    "eyebrow": "भूकंप अवलोकन",
+    "title": "भूकंप गतिविधि",
+    "eventCount": "नमूने में घटनाएँ",
+    "largestMagnitude": "सबसे बड़ा परिमाण",
+    "openCatalog": "भूकंप सूची खोलें"
+  },
   "summary": {
     "accessibleName": "नमूना सूची का सारांश",
     "eventsShown": "दिखाई गई घटनाएँ",

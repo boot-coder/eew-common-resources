@@ -3,6 +3,23 @@
   "workspace": "कार्यक्षेत्र",
   "development": "विकास",
   "developmentShell": "विकास शेल",
+  "dashboard": {
+    "eyebrow": "संचालन अवलोकन",
+    "title": "डैशबोर्ड",
+    "description": "आपके सबसे अधिक उपयोग किए जाने वाले EEW मॉड्यूल का सारांश।",
+    "customize": "डैशबोर्ड अनुकूलित करें",
+    "done": "हो गया",
+    "customizationTitle": "अपना डैशबोर्ड अनुकूलित करें",
+    "customizationDescription": "कार्ड जोड़ें, उनका क्रम बदलें या अनावश्यक कार्ड हटाएँ। आपका लेआउट इस ब्राउज़र में सहेजा जाता है।",
+    "reset": "डिफ़ॉल्ट पुनर्स्थापित करें",
+    "noAvailableWidgets": "सभी उपलब्ध कार्ड पहले से डैशबोर्ड पर हैं।",
+    "loadingWidget": "{{name}} कार्ड लोड हो रहा है…",
+    "moveUp": "{{name}} को ऊपर ले जाएँ",
+    "moveDown": "{{name}} को नीचे ले जाएँ",
+    "removeWidget": "{{name}} कार्ड हटाएँ",
+    "emptyTitle": "आपका डैशबोर्ड खाली है",
+    "emptyDescription": "कार्ड जोड़ने के लिए डैशबोर्ड अनुकूलित करें।"
+  },
   "navigation": {
     "main": "मुख्य नेविगेशन",
     "earthquakes": "भूकंप",

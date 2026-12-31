@@ -3,6 +3,13 @@
   "title": "Earthquake catalog",
   "description": "Review reported events, origin times, magnitudes, and locations.",
   "sampleBadge": "Sample data · not live",
+  "dashboardWidget": {
+    "eyebrow": "EARTHQUAKE OVERVIEW",
+    "title": "Earthquake activity",
+    "eventCount": "Events in sample",
+    "largestMagnitude": "Largest magnitude",
+    "openCatalog": "Open earthquake catalog"
+  },
   "summary": {
     "accessibleName": "Sample catalog summary",
     "eventsShown": "Events shown",
