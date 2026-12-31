@@ -18,6 +18,14 @@ export const SUPPORTED_LOCALES = ['en', 'hi', 'en-XA'] as const
 
 export type SupportedLocale = (typeof SUPPORTED_LOCALES)[number]
 
+const STANDARD_LOCALES: readonly SupportedLocale[] = ['en', 'hi']
+
+export function getSupportedLocales(
+  enablePseudoLocale = false,
+): readonly SupportedLocale[] {
+  return enablePseudoLocale ? SUPPORTED_LOCALES : STANDARD_LOCALES
+}
+
 interface CommonLocaleContextValue {
   locale: SupportedLocale
   changeLocale: (locale: string) => Promise<void>
@@ -28,6 +36,7 @@ interface CommonResourcesProviderProps {
   children: ReactNode
   resourcesBaseUrl: string
   preferredLocale?: string
+  enablePseudoLocale?: boolean
 }
 
 const LocaleContext = createContext<CommonLocaleContextValue | undefined>(
@@ -39,13 +48,14 @@ let initialization: Promise<unknown> | undefined
 
 export function normalizeLocale(
   locale: string | undefined,
+  supportedLocales: readonly SupportedLocale[] = SUPPORTED_LOCALES,
 ): SupportedLocale | undefined {
   if (!locale) {
     return undefined
   }
 
   const normalized = locale.replaceAll('_', '-').toLowerCase()
-  const exactMatch = SUPPORTED_LOCALES.find(
+  const exactMatch = supportedLocales.find(
     (supported) => supported.toLowerCase() === normalized,
   )
 
@@ -54,7 +64,7 @@ export function normalizeLocale(
   }
 
   const language = normalized.split('-')[0]
-  return SUPPORTED_LOCALES.find(
+  return supportedLocales.find(
     (supported) => supported.toLowerCase().split('-')[0] === language,
   )
 }
@@ -63,19 +73,20 @@ export function resolveLocalePreference(
   profileLocale: string | undefined,
   savedLocale: string | undefined,
   browserLocales: readonly string[],
+  supportedLocales: readonly SupportedLocale[] = SUPPORTED_LOCALES,
 ): SupportedLocale {
-  const profileMatch = normalizeLocale(profileLocale)
+  const profileMatch = normalizeLocale(profileLocale, supportedLocales)
   if (profileMatch) {
     return profileMatch
   }
 
-  const savedMatch = normalizeLocale(savedLocale)
+  const savedMatch = normalizeLocale(savedLocale, supportedLocales)
   if (savedMatch) {
     return savedMatch
   }
 
   for (const browserLocale of browserLocales) {
-    const browserMatch = normalizeLocale(browserLocale)
+    const browserMatch = normalizeLocale(browserLocale, supportedLocales)
     if (browserMatch) {
       return browserMatch
     }
@@ -136,6 +147,7 @@ function normalizeBaseUrl(baseUrl: string | undefined): string {
 function initializeI18n(
   resourcesBaseUrl: string,
   locale: SupportedLocale,
+  supportedLocales: readonly SupportedLocale[],
 ): Promise<unknown> {
   if (initialization && initializationBaseUrl !== resourcesBaseUrl) {
     return Promise.reject(
@@ -153,7 +165,7 @@ function initializeI18n(
       .init({
         lng: locale,
         fallbackLng: DEFAULT_LOCALE,
-        supportedLngs: [...SUPPORTED_LOCALES],
+        supportedLngs: [...supportedLocales],
         ns: ['common', 'shell', 'earthquakes', 'users'],
         defaultNS: 'common',
         backend: {
@@ -179,7 +191,9 @@ export function CommonResourcesProvider({
   children,
   resourcesBaseUrl,
   preferredLocale,
+  enablePseudoLocale = false,
 }: CommonResourcesProviderProps) {
+  const supportedLocales = getSupportedLocales(enablePseudoLocale)
   const [locale, setLocale] = useState<SupportedLocale>(DEFAULT_LOCALE)
   const [ready, setReady] = useState(false)
   const [loadError, setLoadError] = useState<Error | undefined>()
@@ -191,6 +205,7 @@ export function CommonResourcesProvider({
       preferredLocale,
       readSavedLocale(),
       getBrowserLocales(),
+      supportedLocales,
     )
 
     let normalizedBaseUrl: string
@@ -206,10 +221,12 @@ export function CommonResourcesProvider({
       }
     }
 
-    initializeI18n(normalizedBaseUrl, browserLocale)
+    initializeI18n(normalizedBaseUrl, browserLocale, supportedLocales)
       .then(() => {
         if (!cancelled) {
-          setLocale(normalizeLocale(i18n.language) ?? DEFAULT_LOCALE)
+          setLocale(
+            normalizeLocale(i18n.language, supportedLocales) ?? DEFAULT_LOCALE,
+          )
           setReady(true)
         }
       })
@@ -228,32 +245,32 @@ export function CommonResourcesProvider({
     return () => {
       cancelled = true
     }
-  }, [preferredLocale, resourcesBaseUrl])
+  }, [preferredLocale, resourcesBaseUrl, supportedLocales])
 
   useEffect(() => {
     function updateLocale(language: string) {
-      setLocale(normalizeLocale(language) ?? DEFAULT_LOCALE)
+      setLocale(normalizeLocale(language, supportedLocales) ?? DEFAULT_LOCALE)
     }
 
     i18n.on('languageChanged', updateLocale)
     return () => {
       i18n.off('languageChanged', updateLocale)
     }
-  }, [])
+  }, [supportedLocales])
 
   useEffect(() => {
     document.documentElement.lang = locale
   }, [locale])
 
   const changeLocale = useCallback(async (requestedLocale: string) => {
-    const supportedLocale = normalizeLocale(requestedLocale)
+    const supportedLocale = normalizeLocale(requestedLocale, supportedLocales)
     if (!supportedLocale) {
       throw new Error(`Unsupported EEW locale: ${requestedLocale}`)
     }
 
     await i18n.changeLanguage(supportedLocale)
     saveLocale(supportedLocale)
-  }, [])
+  }, [supportedLocales])
 
   if (loadError) {
     return (
@@ -282,7 +299,7 @@ export function CommonResourcesProvider({
         value={{
           locale,
           changeLocale,
-          supportedLocales: SUPPORTED_LOCALES,
+          supportedLocales,
         }}
       >
         {children}

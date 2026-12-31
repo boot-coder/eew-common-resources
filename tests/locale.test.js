@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import {
   DEFAULT_LOCALE,
+  getSupportedLocales,
   normalizeLocale,
   resolveLocalePreference,
 } from '../dist/index.js'
@@ -12,6 +13,26 @@ test('normalizes a supported browser locale with a region', () => {
 
 test('normalizes the pseudo-locale region exactly', () => {
   assert.equal(normalizeLocale('en-XA'), 'en-XA')
+})
+
+test('pseudo-locale is available only when explicitly enabled', () => {
+  assert.deepEqual(getSupportedLocales(), ['en', 'hi'])
+  assert.deepEqual(getSupportedLocales(true), ['en', 'hi', 'en-XA'])
+})
+
+test('production locale selection ignores a pseudo-locale preference', () => {
+  const productionLocales = getSupportedLocales()
+
+  assert.equal(normalizeLocale('en-XA', productionLocales), 'en')
+  assert.equal(
+    resolveLocalePreference(
+      'en-XA',
+      'en-XA',
+      ['en-XA'],
+      productionLocales,
+    ),
+    'en',
+  )
 })
 
 test('normalizes Hindi browser locales with a region', () => {

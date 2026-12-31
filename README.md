@@ -25,9 +25,10 @@ English namespace is available at
 3. The browser's preferred languages.
 4. English (`en`).
 
-Supported locales are English (`en`), Hindi (`hi`), and pseudo-localization
-(`en-XA`). Unsupported locale values are ignored, and English is the fallback
-language. Namespaces are `common`, `shell`, `earthquakes`, and `users`.
+English (`en`) and Hindi (`hi`) are supported in every environment.
+Pseudo-localization (`en-XA`) is enabled only in Vite development mode.
+Unsupported locale values are ignored, and English is the fallback language.
+Namespaces are `common`, `shell`, `earthquakes`, and `users`.
 
 `en-XA` is generated from the English JSON files to help test text expansion,
 layout, and interpolation without maintaining a separate translation by hand.
