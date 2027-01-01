@@ -6,7 +6,41 @@
   "navigation": {
     "label": "[!! ËÉáárthqüúáákëé sëéçtïíôóñ !!]",
     "list": "[!! Lïíst !!]",
-    "map": "[!! Mááp !!]"
+    "map": "[!! Mááp !!]",
+    "analysis": "[!! ÁÁñáálysïís !!]"
+  },
+  "analysis": {
+    "eyebrow": "[!! STRÔÓÑG-MÔÓTÏÍÔÓÑ RËÉÇÔÓRDS !!]",
+    "title": "[!! Wáávëéfôórm ááñáálysïís !!]",
+    "description": "[!! ËÉxplôórëé thrëéëé-çôómpôóñëéñt grôóüúñd-môótïíôóñ rëéçôórds frôóm müúltïíplëé stáátïíôóñs áássôóçïíáátëéd wïíth ááñ ëéáárthqüúáákëé. !!]",
+    "sampleBadge": "[!! ÏÍllüústráátïívëé sïígñááls · ñôót ôóbsëérváátïíôóñs !!]",
+    "selectionTitle": "[!! Sëélëéçt ááñ ëéáárthqüúáákëé ááñd stáátïíôóñ rëéçôórd !!]",
+    "earthquake": "[!! ËÉáárthqüúáákëé !!]",
+    "stationRecord": "[!! Stáátïíôóñ rëéçôórd !!]",
+    "originTime": "[!! ÔÓrïígïíñ tïímëé !!]",
+    "distance": "[!! ËÉpïíçëéñtráál dïístááñçëé !!]",
+    "distanceValue": "[!! {{value}} km !!]",
+    "sampleRate": "[!! Sáámplëé ráátëé !!]",
+    "sampleRateValue": "[!! {{value}} Hz !!]",
+    "waveformTitle": "[!! Grôóüúñd ááççëélëéráátïíôóñ tïímëé hïístôóry !!]",
+    "accelerationUnit": "[!! ÁÁççëélëéráátïíôóñ · g !!]",
+    "timeAxis": "[!! Tïímëé (sëéçôóñds) !!]",
+    "accelerationAxis": "[!! ÁÁççëélëéráátïíôóñ (g) !!]",
+    "secondsShort": "[!! s !!]",
+    "chartHint": "[!! Hôóvëér tôó ïíñspëéçt sáámplëés. ÜÚsëé thëé rááñgëé sëélëéçtôór bëélôów thëé çháárt tôó zôóôóm ïíñtôó áá tïímëé ïíñtëérváál; çlïíçk áá lëégëéñd ïítëém tôó tôógglëé áá çôómpôóñëéñt. !!]",
+    "metricsTitle": "[!! Çáálçüúláátëéd grôóüúñd-môótïíôóñ pááráámëétëérs !!]",
+    "metricsDescription": "[!! Váálüúëés çáálçüúláátëéd frôóm thëé sëélëéçtëéd stáátïíôóñ rëéçôórd, shôówñ sëépááráátëély fôór ëéááçh çôómpôóñëéñt. !!]",
+    "metricsCaption": "[!! Pëéáák ááççëélëéráátïíôóñ, pëéáák vëélôóçïíty, ááñd dôómïíñááñt frëéqüúëéñçy by çôómpôóñëéñt. !!]",
+    "component": "[!! Çôómpôóñëéñt !!]",
+    "pga": "[!! PGÁÁ !!]",
+    "pgv": "[!! PGV !!]",
+    "dominantFrequency": "[!! Dôómïíñááñt frëéqüúëéñçy !!]",
+    "components": {
+      "north": "[!! Ñôórth–Sôóüúth !!]",
+      "east": "[!! ËÉáást–Wëést !!]",
+      "vertical": "[!! Vëértïíçáál !!]"
+    },
+    "methodNote": "[!! Dëémôó çáálçüúláátïíôóñs: PGÁÁ ïís thëé láárgëést áábsôólüútëé sáámplëé. PGV ïís thëé pëéáák áábsôólüútëé tráápëézôóïíd-ïíñtëégráátëéd vëélôóçïíty (g çôóñvëértëéd tôó çm/s). Dôómïíñááñt frëéqüúëéñçy ïís thëé láárgëést ñôóñ-zëérôó sïíñglëé-sïídëéd DFT áámplïítüúdëé bïíñ. Ñôó báásëélïíñëé çôórrëéçtïíôóñ ôór fïíltëérïíñg ïís áápplïíëéd; thëésëé váálüúëés áárëé ïíllüústráátïívëé ôóñly. !!]"
   },
   "dashboardWidget": {
     "eyebrow": "[!! LÁÁTËÉST ËÉÁÁRTHQÜÚÁÁKËÉ !!]",

@@ -6,7 +6,41 @@
   "navigation": {
     "label": "Earthquake section",
     "list": "List",
-    "map": "Map"
+    "map": "Map",
+    "analysis": "Analysis"
+  },
+  "analysis": {
+    "eyebrow": "STRONG-MOTION RECORDS",
+    "title": "Waveform analysis",
+    "description": "Explore three-component ground-motion records from multiple stations associated with an earthquake.",
+    "sampleBadge": "Illustrative signals · not observations",
+    "selectionTitle": "Select an earthquake and station record",
+    "earthquake": "Earthquake",
+    "stationRecord": "Station record",
+    "originTime": "Origin time",
+    "distance": "Epicentral distance",
+    "distanceValue": "{{value}} km",
+    "sampleRate": "Sample rate",
+    "sampleRateValue": "{{value}} Hz",
+    "waveformTitle": "Ground acceleration time history",
+    "accelerationUnit": "Acceleration · g",
+    "timeAxis": "Time (seconds)",
+    "accelerationAxis": "Acceleration (g)",
+    "secondsShort": "s",
+    "chartHint": "Hover to inspect samples. Use the range selector below the chart to zoom into a time interval; click a legend item to toggle a component.",
+    "metricsTitle": "Calculated ground-motion parameters",
+    "metricsDescription": "Values calculated from the selected station record, shown separately for each component.",
+    "metricsCaption": "Peak acceleration, peak velocity, and dominant frequency by component.",
+    "component": "Component",
+    "pga": "PGA",
+    "pgv": "PGV",
+    "dominantFrequency": "Dominant frequency",
+    "components": {
+      "north": "North–South",
+      "east": "East–West",
+      "vertical": "Vertical"
+    },
+    "methodNote": "Demo calculations: PGA is the largest absolute sample. PGV is the peak absolute trapezoid-integrated velocity (g converted to cm/s). Dominant frequency is the largest non-zero single-sided DFT amplitude bin. No baseline correction or filtering is applied; these values are illustrative only."
   },
   "dashboardWidget": {
     "eyebrow": "LATEST EARTHQUAKE",
